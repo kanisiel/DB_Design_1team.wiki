@@ -6,11 +6,11 @@
 	- ERD Drawing Tools : DA#
 
 2. Task Distributions
+	- Kim Hocheol : Project Manager.
+	                Please input here
 	- Lee Junsoo : Main Developer. Back-End Developer. DBA.
 	               System Core Implementation and System Integration.
 		       Administrating ORACLE DB Servers.
-	- Kim Hocheol : Project Manager.
-	                Please input here
 	- Lee Minkyeong : Front-End Developer.
 			  UI/UX and Create Page Views.
 	- Lim Hyunjun : Front-End Developer.
